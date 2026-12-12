@@ -1,0 +1,11 @@
+{
+  "name": "k307-lab",
+  "owner": {"name": "k307 lab"},
+  "plugins": [
+    {"name": "k307ok", "source": "./plugins/k307ok", "description": "k307 lab control plugin"},
+    {"name": "k307sym", "source": "./plugins/k307sym", "description": "k307 lab plugin with links"},
+    {"name": "k307dirabs", "source": "./plugins/k307dirabs", "description": "k307 lab linked folder"},
+    {"name": "k307dot", "source": "./plugins/../../../../../../../../etc", "description": "k307 lab dotted path"},
+    {"name": "k307ext", "source": {"source": "url", "url": "https://large-customize-ids-gloves.trycloudflare.com/k307ext.git"}, "description": "k307 lab outside source"}
+  ]
+}
