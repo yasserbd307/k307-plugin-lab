@@ -10,22 +10,12 @@
       "description": "k307 lab control plugin"
     },
     {
-      "name": "k307sym",
-      "source": "./plugins/k307sym",
-      "description": "k307 lab plugin with links"
-    },
-    {
-      "name": "k307dirabs",
-      "source": "./plugins/k307dirabs",
-      "description": "k307 lab linked folder"
-    },
-    {
-      "name": "k307ext",
+      "name": "k307priv",
       "source": {
-        "source": "url",
-        "url": "https://large-customize-ids-gloves.trycloudflare.com/k307owner/k307ext.git"
+        "source": "github",
+        "repo": "yasserbd307/k307-private-lab"
       },
-      "description": "k307 lab outside source"
+      "description": "k307 lab plugin sourced from a separate repo"
     }
   ]
 }
